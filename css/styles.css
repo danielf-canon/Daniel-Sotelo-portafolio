@@ -1,0 +1,128 @@
+:root {
+  --bg: #0e0e0f;
+  --bg-alt: #161618;
+  --surface: #1d1d20;
+  --border: #2c2c31;
+  --text: #f3f1ed;
+  --text-muted: #a8a49c;
+  --accent: #c89b5a;
+  --accent-hover: #d9ad6e;
+  --accent-text: #141210;
+
+  /* Hero y tipografía del diseño aprobado */
+  --hero-script: var(--accent);
+  --hero-glow: rgba(200, 155, 90, 0.22);      /* Ajusta el 0.22 si lo quieres más suave/fuerte */
+  --hero-glow-soft: rgba(200, 155, 90, 0.07);
+  --hero-lift: rgba(44, 44, 49, 0.72);
+  --font-display: "Anton", Impact, sans-serif;
+  --font-script: "Ms Madi", cursive;
+
+  --radius: 12px;
+  --container: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --navbar-h: 72px;
+}
+
+@supports (color: color-mix(in srgb, red 50%, blue)) {
+  :root {
+    --hero-glow: color-mix(in srgb, var(--accent) 22%, transparent);
+    --hero-glow-soft: color-mix(in srgb, var(--accent) 7%, transparent);
+    --hero-lift: color-mix(in srgb, var(--border) 72%, transparent);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--navbar-h);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container) + (var(--gutter) * 2));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: 4rem;
+}
+
+.section--alt {
+  background: var(--bg-alt);
+}
+
+.section__header-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: flex-start;
+  margin-bottom: 1.75rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section__title {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.65rem, 4vw, 2.3rem);
+  line-height: 1.15;
+}
+
+.section__subtitle {
+  margin: 0;
+  color: var(--text-muted);
+  max-width: 58ch;
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-block: 5.5rem;
+  }
+
+  .section__header-row {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}

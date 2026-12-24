@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "calificacion": null,
+    "totalTexto": "",
+    "fuenteTexto": "Ver perfil y reseñas en Fresha",
+    "fuenteUrl": "https://www.fresha.com/es/a/muy-chimbita-sede-norte-170-bogota-cl-166-46-5-calle-166-465-s7dlrsj0/booking?menu=true&pId=2803457&dppub=true&employeeId=5124854"
+  },
+  "resenas": [
+    {
+      "id": "resena-01",
+      "autor": "Andrés G. ",
+      "servicio": "Experiencia en Corte de cabello",
+      "calificacion": 5,
+      "fecha": "",
+      "fuente": "Fresha",
+      "texto": "Toca escribir algo aquí, pero no sé qué. Es un ejemplo de reseña para mostrar cómo se vería en la página web."
+    },
+    {
+      "id": "resena-02",
+      "autor": "Camilo R.",
+      "servicio": "Corte y arreglo de barba",
+      "calificacion": 5,
+      "fecha": "",
+      "fuente": "Google",
+      "texto": "Toca escribir algo aquí, pero no sé qué. Es un ejemplo de reseña para mostrar cómo se vería en la página web."
+    },
+    {
+      "id": "resena-03",
+      "autor": "Mateo V.",
+      "servicio": "Experiencia Gold Y Corte",
+      "calificacion": 5,
+      "fecha": "",
+      "fuente": "Instagram",
+      "texto": "Toca escribir algo aquí, pero no sé qué. Es un ejemplo de reseña para mostrar cómo se vería en la página web."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fade-01",
+    "categoria": "fade",
+    "full": "assets/images/portafolio/retrato.webp",
+    "thumb": "assets/images/portafolio/retrato.webp",
+    "alt": "Skin fade medio con textura arriba visto de perfil",
+    "caption": "Skin fade medio con textura",
+    "duracion": "55 min",
+    "bookingUrl": null
+  },
+  {
+    "id": "tijera-01",
+    "categoria": "tijera",
+    "full": "assets/images/portafolio/daniel.webp",
+    "thumb": "assets/images/portafolio/daniel.webp",
+    "alt": "Corte clásico a tijera con volumen natural",
+    "caption": "Corte clásico a tijera",
+    "duracion": "55 min",
+    "bookingUrl": null
+  },
+  {
+    "id": "barba-01",
+    "categoria": "barba",
+    "full": "assets/images/portafolio/s.webp",
+    "thumb": "assets/images/portafolio/s.webp",
+    "alt": "Fade bajo acompañado de perfilado y arreglo de barba",
+    "caption": "Corte y arreglo de barba",
+    "duracion": "1 h y 25 min",
+    "bookingUrl": null
+  },
+  {
+    "id": "diseno-01",
+    "categoria": "diseno",
+    "full": "assets/images/portafolio/l.webp",
+    "thumb": "assets/images/portafolio/l.webp",
+    "alt": "Fade limpio con líneas geométricas laterales",
+    "caption": "Fade + diseño lateral",
+    "duracion": "55 min",
+    "bookingUrl": null
+  }
+]
